@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: BatchTesteImpl
+
+  datasource:
+    url: jdbc:postgresql://localhost:5433/codechella
+    jdbc-url: jdbc:postgresql://localhost:5433/codechella
+    username: root
+    password: 2004
+
+server:
+  port: 9091
